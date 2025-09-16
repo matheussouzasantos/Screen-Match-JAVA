@@ -1,16 +1,17 @@
+import com.matheuscode.screenmatch.modelos.Filme;
+
 public class Main {
     public static void main(String[] args) {
-        Filme meuFilme = new Filme();
-        meuFilme.nomeFilme = "Poor Things";
-        meuFilme.anoLancamento = 2023;
-        meuFilme.movieDuration = 141;
+        Filme filme = new Filme();
+        filme.setNomeFilme("Poor Things");
+        filme.setAnoLancamento(2023);
+        filme.setMovieDuration(141);
 
-        meuFilme.mostraDetalhes();
-        meuFilme.avalia(8);
-        meuFilme.avalia(5);
-        meuFilme.avalia(10);
+        filme.mostraDetalhes();
+        filme.avalia(8);
+        filme.avalia(5);
+        filme.avalia(10);
 
-        System.out.println("A média de avaliacoes de " + meuFilme.nomeFilme + " é de " + meuFilme.mediaAvaliacoes());
-
+        System.out.printf("%nA média de avaliacoes é de %.1f %nSeu total de avaliacoes é: %d %n", filme.mediaAvaliacoes(), filme.getTotalAvaliacoes());
     }
 }

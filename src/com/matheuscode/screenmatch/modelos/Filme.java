@@ -1,10 +1,16 @@
+package com.matheuscode.screenmatch.modelos;
+
 public class Filme {
-    String nomeFilme;
-    short anoLancamento;
-    boolean incluidoPlano;
-    float somaAvaliacoes;
-    short totalAvaliacoes;
-    short movieDuration;
+    private String nomeFilme;
+    private int anoLancamento;
+    private boolean incluidoPlano;
+    private float somaAvaliacoes;
+    private int totalAvaliacoes;
+    private int movieDuration;
+
+    public int getTotalAvaliacoes(){
+        return totalAvaliacoes;
+    }
 
     public int getAnoLancamento() {
         return anoLancamento;
@@ -43,12 +49,12 @@ public class Filme {
         System.out.println("Ano de lancamento: " + anoLancamento);
     }
 
-    void avalia(float nota){
+    public void avalia(float nota){
         somaAvaliacoes += nota;
         totalAvaliacoes++;
     }
 
-    float mediaAvaliacoes(){
+    public float mediaAvaliacoes(){
         return  somaAvaliacoes / totalAvaliacoes;
     }
 }
